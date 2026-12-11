@@ -39,9 +39,9 @@ Royalpad is a custom macropad that uses the Seeed Studio XIAO RP2040, QMK firmwa
 | White Blank DSA Keycaps | 9 | Blank DSA-profile keycaps compatible with the selected switches | White, unlabelled keycaps - Provided by Hack Club |
 | M3 × 16 mm Screws | 4 | Enclosure mounting fasteners | Provided by Hack Club |
 | Custom PCB | 1 | Custom-designed Royalpad circuit board | Designed in KiCad |
-| 3D-Printed Top Case | 1 | Upper enclosure for the macropad | Designed in SolidWorks |
-| 3D-Printed Bottom Case | 1 | Lower enclosure housing the PCB and electronics | Designed in SolidWorks |
-| Rotary Encoder Knob | 1 | Knob compatible with the EC11E encoder shaft | Provided by Hack Club |
+| 3D-Printed Top Case | 1 | Upper enclosure for the macropad | Designed in SolidWorks, 3D-Printed |
+| 3D-Printed Bottom Case | 1 | Lower enclosure housing the PCB and electronics | Designed in SolidWorks, 3D-Printed |
+| Rotary Encoder Knob | 1 | Knob compatible with the EC11E encoder shaft | 3D-Printed |
 
 
 ## Firmware overview
